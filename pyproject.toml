@@ -6,6 +6,7 @@ build-backend = "setuptools.build_meta"
 name = "cpp-dependency-graph"
 version = "0.1.0"
 description = "Build and query a C++ include dependency graph from compile_commands.json"
+readme = "README.md"
 requires-python = ">=3.8"
 license = { file = "LICENSE" }
 dependencies = ["PyYAML"]
