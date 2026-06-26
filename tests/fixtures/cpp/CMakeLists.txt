@@ -1,0 +1,5 @@
+cmake_minimum_required(VERSION 3.10)
+project(deptest CXX)
+set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
+add_executable(deptest src/a.cpp src/b.cpp)
+target_include_directories(deptest PRIVATE src/include)
